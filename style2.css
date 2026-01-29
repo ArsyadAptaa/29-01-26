@@ -1,0 +1,54 @@
+h1 {
+    color: brown;
+    font-size: 75px;
+}
+
+.intro {
+    color: black;
+background-color: white;
+font-size: 40px;
+}
+
+p {
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+    background-color: wheat;
+}
+
+.red {
+    color: red;
+    background-color: white;
+}
+
+.orange {
+    color:orange ;
+    background-color: white;
+}
+
+.yellow {
+    color: yellow;
+    background-color: white;
+}
+
+.green {
+    color: green;
+    background-color: white;
+}
+
+.blue {
+    color: blue;
+    background-color: white;
+}
+
+.cyan {
+    color: cyan;
+    background-color: white;
+}
+
+.navy {
+    color: navy;
+    background-color: white;
+}
